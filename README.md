@@ -6,7 +6,11 @@
 
 视觉引擎移植自我自己之前写的 CHRONOS WebUI（3D Todo Fullstack Template）—— 同一套 FBM 噪声球、四种程序化造型、相位过渡曲线和全部 GLSL 着色器。
 
-> 截图 / 动图待补。跑起来之后建议放一张 `docs/preview.png` 在这里。
+> 动图受大小帧率问题演示不流畅，仅展示效果，动态随机，非固定动画。
+
+![效果演示 1](docs/demo-161443.gif)
+
+![效果演示 2](docs/demo-161147.gif)
 
 ## 特性
 
