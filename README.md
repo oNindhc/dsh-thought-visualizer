@@ -5,14 +5,15 @@
 > 插件包名为 `@local/dsh-think-3d`，在 DSH 设置里显示为「3D 思考 / 3D thinking」。包名与仓库名不同不影响安装。
 
 视觉引擎移植自我自己之前写的 CHRONOS WebUI（3D Todo Fullstack Template）—— 同一套 FBM 噪声球、四种程序化造型、相位过渡曲线和全部 GLSL 着色器。
+<img width="2852" height="1422" alt="image" src="https://github.com/user-attachments/assets/45891e37-6cfe-4be9-a65f-7c68cf9d7274" />
 
 > 动图受大小帧率问题演示不流畅，仅展示效果，动态随机，非固定动画。想看流畅效果请点下面的视频。
-> 静默状态
+> 静默状态   
 > <img width="398" height="328" alt="image" src="https://github.com/user-attachments/assets/9beba537-48e6-4c7f-a5c0-3b5bfcd50f25" />
-<img width="394" height="404" alt="image" src="https://github.com/user-attachments/assets/85bd4a83-2f85-4ab4-806f-d47216f61480" />
+<img width="394" height="404" alt="image" src="https://github.com/user-attachments/assets/85bd4a83-2f85-4ab4-806f-d47216f61480" />   
 思考中状态
 > <img width="392" height="402" alt="image" src="https://github.com/user-attachments/assets/d7560c02-4060-4186-9724-c8db4d2a0731" />
-<img width="404" height="406" alt="image" src="https://github.com/user-attachments/assets/4ffedeba-8aca-4fe2-8538-44583d09691f" />
+<img width="404" height="406" alt="image" src="https://github.com/user-attachments/assets/4ffedeba-8aca-4fe2-8538-44583d09691f" />   
 我比较喜欢形变这个体现，网格是对AI的束缚，思考中时更多的能量体挣脱网格，那些原本安静的能量会从网格的缝隙中猛烈突破，形态变得狂野、锐利、充满爆发力。
 思考结束的瞬间，能量又会缓缓收拢，重新被网格包裹，回归平静。
 
