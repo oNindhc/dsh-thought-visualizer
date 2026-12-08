@@ -1,6 +1,8 @@
-# dsh-think-3d
+# dsh-thought-visualizer
 
 给 [DeepSeek Harness](https://github.com/deepseek-ai) 的 Web UI 加一个**会呼吸的 3D 液态球**，用它在助手「思考中」时替换掉原来那个扁平的小图标。
+
+> 插件包名为 `@local/dsh-think-3d`，在 DSH 设置里显示为「3D 思考 / 3D thinking」。包名与仓库名不同不影响安装。
 
 视觉引擎移植自我自己之前写的 CHRONOS WebUI（3D Todo Fullstack Template）—— 同一套 FBM 噪声球、四种程序化造型、相位过渡曲线和全部 GLSL 着色器。
 
@@ -22,7 +24,7 @@
 
 ```
 plugin_manager: install_bundle
-  target: "github:<your-username>/dsh-think-3d"
+  target: "github:oNindhc/dsh-thought-visualizer"
 ```
 
 或者打开 **设置 → 插件 → 添加插件**，填入同一个 `github:` 地址。
@@ -31,7 +33,7 @@ plugin_manager: install_bundle
 
 ```
 plugin_manager: install_bundle
-  target: "D:\\path\\to\\dsh-think-3d"
+  target: "D:\\path\\to\\dsh-thought-visualizer"
 ```
 
 安装完**刷新页面**（`Ctrl+Shift+R`）。更新版本后同样需要刷新。
