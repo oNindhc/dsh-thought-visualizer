@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "3D thinking",
+    "description": "Replace the DSH thinking indicator with an animated 3D morph canvas and add a left-sidebar entry to switch between blob, lattice, metamorph and particles styles. Dark-mode page colors are re-tuned so the 3D glow reads well on both light and dark backgrounds. Streaming output and the chat flow are not modified.",
+    "detail": "docs/DETAIL.md"
+  },
+  "ui": {
+    "sidebar.label": "3D thinking",
+    "sidebar.hint": "Pick a style",
+    "sidebar.styles.blob": "Blob",
+    "sidebar.styles.lattice": "Lattice",
+    "sidebar.styles.metamorph": "Metamorph",
+    "sidebar.styles.particles": "Particles",
+    "sidebar.dark": "Dark palette",
+    "sidebar.thinking": "Thinking",
+    "thinking.indicator.aria": "3D thinking indicator",
+    "thinking.fallback.aria": "Static thinking indicator"
+  }
+}

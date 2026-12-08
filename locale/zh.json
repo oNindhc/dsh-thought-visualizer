@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "3D 思考动画",
+    "description": "把 DSH 的「思考中」指示器替换为 3D 形变动画，并在左侧栏加入入口用于切换 blob、lattice、metamorph、particles 四种风格。深色模式下重新调色，让 3D 辉光在明暗两种背景上都能看清。流式输出与对话流程不做改动。",
+    "detail": "docs/DETAIL.md"
+  },
+  "ui": {
+    "sidebar.label": "3D 思考",
+    "sidebar.hint": "选择风格",
+    "sidebar.styles.blob": "液滴",
+    "sidebar.styles.lattice": "晶格",
+    "sidebar.styles.metamorph": "形变",
+    "sidebar.styles.particles": "粒子",
+    "sidebar.dark": "深色配色",
+    "sidebar.thinking": "思考中",
+    "thinking.indicator.aria": "3D 思考指示器",
+    "thinking.fallback.aria": "静态思考指示器"
+  }
+}

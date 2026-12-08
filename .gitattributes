@@ -1,0 +1,3 @@
+# Normalize line endings so the generated client.js stays byte-stable and
+# diffs stay readable across platforms.
+* text=auto eol=lf

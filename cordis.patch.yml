@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-think-3d
+      name: '@local/dsh-think-3d'
+      config:
+        style: blob
+        dark: true

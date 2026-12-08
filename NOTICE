@@ -1,0 +1,26 @@
+dsh-think-3d
+============
+
+A DeepSeek Harness (DSH) client plugin that renders an animated 3D morph
+sphere for the assistant's "thinking" state, replacing DSH's flat indicator.
+
+The visual engine — the FBM-noise sphere, the four procedural styles, the
+display-phase ramp and all shader code — is ported from the CHRONOS
+"3D Todo Fullstack Template" WebUI, written by the same author as this plugin.
+It is reused here under the author's own permission.
+
+Third-party components
+----------------------
+
+three.js
+    Copyright 2010-2026 Three.js Authors
+    SPDX-License-Identifier: MIT
+    https://github.com/mrdoob/three.js
+
+    three.js is bundled inline into client.js by esbuild, which preserves the
+    license banner above in the generated file. No modification is made to
+    three.js itself; it is used through its public API.
+
+The plugin-specific code — DSH slot integration, the generation-phase probe,
+viewport anchoring, the palette system, localization and the build pipeline —
+is original to this package.
